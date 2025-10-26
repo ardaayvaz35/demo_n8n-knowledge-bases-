@@ -1,0 +1,39 @@
+Alan,Bilgi
+Otel Adı,Yıldız Konak Oteli
+Adres,"Sahil Bulvarı No: 42, 34000, İstanbul, Türkiye"
+Telefon,+90 (212) 555 1985
+E-posta,info@stellar-residence.com
+Web Sitesi,www.stellar-residence.com
+Konsept,Oda Kahvaltı (BB) & Yarım Pansiyon (HB) seçenekli Şehir Oteli
+
+Oda Tipi,Özellikler,Maks. Kapasite
+Standart Oda,"Kraliçe boy yatak, şehir manzarası, minibar, ücretsiz Wi-Fi",2 Yetişkin
+Delüks Oda,"King boy yatak, deniz manzarası, oturma alanı, Nespresso makinesi, ücretsiz Wi-Fi",2 Yetişkin + 1 Çocuk
+Suit,"Ayrı oturma odası, King yatak, balkon, jakuzi, çalışma masası, ücretsiz Wi-Fi",3 Yetişkin veya 2 Yetişkin + 2 Çocuk
+Engelli Dostu Oda,"Geniş kapılar, alçak anahtarlar, banyoda tutacaklar, King yatak, ücretsiz Wi-Fi",2 Yetişkin
+
+Mekan,Hizmet,Saatler,Notlar
+Ana Restoran (Şölen),Kahvaltı (Açık Büfe),07:00 - 10:30,Oda Kahvaltı ücretine dahildir.
+Ana Restoran (Şölen),Akşam Yemeği (Set Menü/Açık Büfe),19:00 - 22:00,Yarım Pansiyon ücretine dahildir.
+Teras Bar (Manzara),İçecekler ve Hafif Atıştırmalıklar,11:00 - 00:00,Alakart servis (ücretlidir).
+Oda Servisi,Menüye göre sıcak/soğuk yemekler,24 Saat,Ek servis ücreti uygulanır.
+
+Olanak,Açıklama,Ücret Durumu
+Wi-Fi,Tüm odalarda ve ortak alanlarda yüksek hızlı internet,Ücretsiz
+Otopark,Kapalı ve açık otopark (Vale hizmeti mevcuttur),Ücretsiz
+Fitness Merkezi,Son teknoloji ekipmanlar (Spor salonu),Ücretsiz (24 Saat açık)
+Spa & Wellness,"Türk Hamamı, Sauna, Buhar Odası",Ücretsiz
+Masaj/Terapiler,Çeşitli masaj ve terapi hizmetleri,Ekstra Ücretli
+Toplantı Salonları,"3 farklı boyutta, tam donanımlı salonlar",Ekstra Ücretli
+Çamaşırhane,"Yıkama, kurutma ve ütüleme hizmetleri",Ekstra Ücretli
+Evcil Hayvan,Belirli odalarda küçük evcil hayvan kabul edilir.,Günlük 50 TL ücretli
+
+Soru,Cevap
+Otele en yakın havalimanı hangisidir?,"İstanbul Havalimanı (IST), otele yaklaşık 45 km mesafededir."
+Havaalanı transferi düzenliyor musunuz?,"Evet, özel transfer hizmetimiz mevcuttur. Rezervasyon için lütfen 24 saat önceden bilgi verin. Ücretli bir hizmettir."
+İptal politikası nedir?,Standart rezervasyonlarda giriş tarihinden 48 saat öncesine kadar yapılan iptallerde ücret alınmaz. Daha sonrası için bir gecelik ücret tahsil edilir. (Promosyonlu fiyatlar farklı olabilir.)
+Sigara içilen odalarınız var mı?,Tüm odalarımız sigara içilmez odalardır. Sigara içmek için otel dışındaki belirlenmiş alanları kullanabilirsiniz.
+Bebek yatağı temin edilebilir mi?,"Evet, 3 yaş altı çocuklar için bebek yatağı ücretsiz olarak temin edilir. Lütfen rezervasyon sırasında belirtin."
+Fatura talebi nasıl yapılır?,Çıkış sırasında resepsiyona vergi numarası ve şirket bilgilerinizi iletmeniz yeterlidir.
+
+
